@@ -1,0 +1,6 @@
+# core dependencies
+numpy>=1.24
+opencv-python>=4.8
+
+# optional: only needed for the unit tests
+pytest>=7.0
